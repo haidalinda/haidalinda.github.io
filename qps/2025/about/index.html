@@ -57,7 +57,8 @@ section>div>.venue:first-child{border-top:0;padding-top:6px}
 <section class="about">
   <h1>About</h1>
   {%- capture who -%}{% if cfg.about.founder_link %}<a href="{{ cfg.about.founder_link }}" target="_blank" rel="noopener">{{ cfg.about.founder }}</a>{% else %}{{ cfg.about.founder }}{% endif %}{%- endcapture -%}
-  <p>{{ cfg.about.text | replace: '{founder}', who }}</p>
+  {%- assign tok = '{founder}' -%}
+  <p>{{ cfg.about.text | replace: tok, who }}</p>
 </section>
 </main>
 </body>
