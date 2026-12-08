@@ -9,12 +9,18 @@ final_name: QA Pinball Series Finals
 accent: "#fccc0a"
 
 # Tip jar and About page stay hidden until they are set to true
-show_tip_jar: false
-show_about: false
+show_tip_jar: true
+show_about: true
 
 # Venmo handle for the tip jar. A year's series.yml can override it
-venmo:
+venmo: qa-pinball-test
 
 # Badge labels for the series creator and stop organizers
 creator_badge: Series organizer
 organizer_badge: Stop organizer
+
+# About page text. {founder} in the text becomes the name, linked if founder_link is set
+about:
+  founder: Wynn V.
+  founder_link: https://example.com/qa-organizer
+  text: The QA Pinball Series was launched in 2025 by {founder} to encourage more competitive pinball across the boroughs.
