@@ -5,53 +5,53 @@
   date: 2025-02-09
   venue: Bumper Bar
   organizer: Kelp Y.
-  event:
+  event: https://example.com/qa-stop-1
   winner:
 - num: 2
   date: 2025-03-02
   venue: Plunger Tavern
   organizer: Wren K.
-  event:
+  event: https://example.com/qa-stop-2
   winner:
 - num: 3
   date: 2025-04-06
   venue: Flipper Lounge
   organizer: Eden X.
-  event:
+  event: https://example.com/qa-stop-3
   winner:
 - num: 4
   date: 2025-05-18
   venue: Tilt Taproom
   organizer: Zion E.
-  event:
+  event: https://example.com/qa-stop-4
   winner:
 - num: 5
   date: 2025-06-28
   venue: Drain Pub
   organizer: Wynn V.
-  event:
+  event: https://example.com/qa-stop-5
   winner:
 - num: 6
   date: 2025-07-27
   venue: Outlane Arcade
   organizer: Lyric K.
-  event:
+  event: https://example.com/qa-stop-6
   winner:
 - num: 7
   date: 2025-08-31
   venue: Skillshot Social
   organizer: Wynn V.
-  event:
+  event: https://example.com/qa-stop-7
   winner:
 - num: 8
   date: 2025-09-28
   venue: Ramp Room
   organizer: Wynn V.
-  event:
+  event: https://example.com/qa-stop-8
   winner:
 - num: 9
   date: 2025-10-26
   venue: Orbit Alley
   organizer: Wynn V.
-  event:
+  event: https://example.com/qa-stop-9
   winner:
