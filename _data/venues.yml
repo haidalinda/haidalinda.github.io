@@ -1,18 +1,27 @@
 - name: Bumper Bar
   address: 100 Example St, Queens, NY 11100
+  website: https://example.com/qa-venue-1
 - name: Plunger Tavern
   address: 110 Example St, Queens, NY 11101
+  website: https://example.com/qa-venue-2
 - name: Flipper Lounge
   address: 120 Example St, Queens, NY 11102
+  website: https://example.com/qa-venue-3
 - name: Tilt Taproom
   address: 130 Example St, Queens, NY 11103
+  website: https://example.com/qa-venue-4
 - name: Drain Pub
   address: 140 Example St, Queens, NY 11104
+  website: https://example.com/qa-venue-5
 - name: Outlane Arcade
   address: 150 Example St, Queens, NY 11105
+  website: https://example.com/qa-venue-6
 - name: Skillshot Social
   address: 160 Example St, Queens, NY 11106
+  website: https://example.com/qa-venue-7
 - name: Ramp Room
   address: 170 Example St, Queens, NY 11107
+  website: https://example.com/qa-venue-8
 - name: Orbit Alley
   address: 180 Example St, Queens, NY 11108
+  website: https://example.com/qa-venue-9
