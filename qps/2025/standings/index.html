@@ -98,6 +98,7 @@ ol.stand{margin-top:-34px}
 .champ .what{color:var(--muted)}
 .champ .what a{color:var(--yellow);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .champ .what a:hover{color:var(--fg)}
+.totop{text-align:center}.totop a{font-weight:700;font-size:16px;color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
@@ -147,6 +148,7 @@ ol.stand{margin-top:-34px}
 {% assign first = stops | first %}
 <p class="muted">No standings yet.{% if first.venue and first.date %} The first stop is {{ first.date | date: "%b %-d" }} at {{ first.venue }}.{% elsif first.venue and first.month %} The first stop is in {{ first.month | date: "%B" }} at {{ first.venue }}.{% endif %}</p>
 {% endif %}
+<p class="totop"><a href="#">&uarr; Back to top</a></p>
 </main>
 </body>
 </html>
