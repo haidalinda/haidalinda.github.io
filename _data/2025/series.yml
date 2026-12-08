@@ -1,0 +1,17 @@
+best_count: 5
+finalists: 32
+# Ties that include a top seed are highlighted
+top_seeds: 8
+top_points: 100
+# Gets the Series organizer badge. Short name as in the standings
+creator: Wynn V.
+final_date: 2025-12-21
+final_venue:
+site_url: https://haidalinda.github.io/qps
+email:
+matchplay_series:
+matchplay_finals:
+# Full name. Set only from a confirmed winner, never from the standings
+winner: Lyric Keller
+# IFPA page of the finals
+event:

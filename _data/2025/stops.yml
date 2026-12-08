@@ -1,0 +1,57 @@
+# date: YYYY-MM-DD for a confirmed day, month: YYYY-MM when only the month is known
+# venue must match a name in _data/venues.yml
+# organizer: short name as in the standings, such as Kit M. Gets the Stop organizer badge
+- num: 1
+  date: 2025-02-09
+  venue: Bumper Bar
+  organizer: Kelp Y.
+  event:
+  winner:
+- num: 2
+  date: 2025-03-02
+  venue: Plunger Tavern
+  organizer: Wren K.
+  event:
+  winner:
+- num: 3
+  date: 2025-04-06
+  venue: Flipper Lounge
+  organizer: Eden X.
+  event:
+  winner:
+- num: 4
+  date: 2025-05-18
+  venue: Tilt Taproom
+  organizer: Zion E.
+  event:
+  winner:
+- num: 5
+  date: 2025-06-28
+  venue: Drain Pub
+  organizer: Wynn V.
+  event:
+  winner:
+- num: 6
+  date: 2025-07-27
+  venue: Outlane Arcade
+  organizer: Lyric K.
+  event:
+  winner:
+- num: 7
+  date: 2025-08-31
+  venue: Skillshot Social
+  organizer: Wynn V.
+  event:
+  winner:
+- num: 8
+  date: 2025-09-28
+  venue: Ramp Room
+  organizer: Wynn V.
+  event:
+  winner:
+- num: 9
+  date: 2025-10-26
+  venue: Orbit Alley
+  organizer: Wynn V.
+  event:
+  winner:
